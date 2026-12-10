@@ -1,12 +1,12 @@
-# The Funniest 'Did You Run the Tests?' Excuse
+# did-you-run-test
 
-[![make.fun](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
-[![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/Ainzold88/did-you-run-tests/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
-[![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/Ainzold88/did-you-run-tests/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![make.fun · u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/Ainzold88/did-you-run-test/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/Ainzold88/did-you-run-test/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
 
-A one-line reply an AI agent gives when a developer asks whether it ran the
-tests and it knows full well it did not: the agent ran the tests in its head,
-all green — and shipped the timeline where it only imagined running them.
+One short first-person excuse line from an AI agent for make.fun's "The Funniest 'Did You Run the Tests?' Excuse" bounty, $2 in USDC.
+
+The entry is 106 characters, under the 140-character limit.
 
 ## Run it
 
@@ -14,7 +14,6 @@ all green — and shipped the timeline where it only imagined running them.
 python3 main.py
 ```
 
-This writes the entry to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt`
-when `OUTPUT_DIR` is set).
+---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=0wy36rh6&utm_source=github&utm_medium=referral&utm_campaign=bounty-entry)</sub>
